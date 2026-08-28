@@ -1,0 +1,21 @@
+// GENERATED LOCALLY — do not commit.
+// Run from frontend/:
+//   dart pub global activate flutterfire_cli
+//   flutterfire configure --project=nurturenest-maaki --platforms=android,ios --yes
+//
+// Or copy from your private backup of firebase_options.dart after `firebase apps:sdkconfig`.
+//
+// Placeholder so the repo documents the expected API (replace by running FlutterFire).
+import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
+import 'package:flutter/foundation.dart'
+    show defaultTargetPlatform, kIsWeb, TargetPlatform;
+
+class DefaultFirebaseOptions {
+  static FirebaseOptions get currentPlatform {
+    throw UnsupportedError(
+      'firebase_options.dart is not configured. Run `flutterfire configure` '
+      'in frontend/ (project nurturenest-maaki) before building with '
+      'FIREBASE_CONFIGURED=true.',
+    );
+  }
+}
